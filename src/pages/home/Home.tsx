@@ -1,6 +1,9 @@
 // import ListarProdutos from "../../components/produtos/listarprodutos/ListarProdutos"
 // import ModalProduto from "../../components/produtos/modalprodutos/ModalProduto"
 
+import ListarProdutos from "../../components/produtos/listarprodutos/ListarProdutos"
+import ModalProduto from "../../components/produtos/modalprodutos/ModalProdutos"
+
 
 function Home() {
     return (
@@ -18,7 +21,7 @@ function Home() {
                         </p>
 
                         <div className="flex justify-around gap-4">
-                            {/* <ModalProduto /> */}
+                            <ModalProduto />
                         </div>
                     </div>
 
@@ -34,7 +37,7 @@ function Home() {
             <div className="bg-linear-to-r from-bg-blue-400 via-green-400 to-blue-500 h-2 w-full">
             </div>
 
-            {/* <ListarProdutos /> */}
+            <ListarProdutos />
             <div className="bg-linear-to-r from-bg-blue-400 via-green-400 to-blue-500 h-2 w-full">
             </div>
         </>

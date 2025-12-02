@@ -19,7 +19,9 @@ function Navbar() {
                     <Link to="/categorias" className="hover:text-green-200 hover:font-semibold cursor-pointer transition">
                         Categorias
                     </Link>
-                    Produtos
+                    <Link to="/produtos" className="hover:text-green-200 hover:font-semibold cursor-pointer transition">
+                        Produtos
+                    </Link>
                     <Link to="/cadastrarcategoria" className="hover:text-green-200 hover:font-semibold cursor-pointer transition">
                         Cadastrar categoria
                     </Link>
